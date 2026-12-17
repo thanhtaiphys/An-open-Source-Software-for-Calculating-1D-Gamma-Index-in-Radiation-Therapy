@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamma1d-rt"
+version = "2.0.0"
+description = "Open-source 1D Gamma Index verification toolkit (MATLAB archival + vectorized Python Low 1998 / AAPM TG-218 & legacy JKSUS 2023 modes) for radiotherapy dosimetry."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "Thanh-Tai Duong", email = "dttai@ntt.edu.vn" },
+]
+keywords = ["medical-physics", "radiotherapy", "gamma-index", "aapm-tg218", "egsnrc", "dosimetry"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "numpy>=1.24",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "ruff>=0.4",
+]
+
+[project.scripts]
+gamma1d-eval = "gamma1d.cli:main"
+
+[project.urls]
+Homepage = "https://thanhtaiduong.com/research/#lab-gamma"
+Repository = "https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

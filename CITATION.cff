@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Open-Source 1D Gamma Index Software for Radiation Therapy Verification"
+message: "If you use this software (MATLAB or Python companion) in radiotherapy QA or research, please cite the accompanying Journal of King Saud University - Science paper."
+type: software
+version: "2.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy"
+url: "https://thanhtaiduong.com/research/#lab-gamma"
+authors:
+  - family-names: Duong
+    given-names: Thanh-Tai
+    orcid: "https://orcid.org/0000-0001-7276-8105"
+    affiliation: "Department of Medical Physics, Faculty of Medicine, Nguyen Tat Thanh University, Ho Chi Minh City, Viet Nam"
+keywords:
+  - gamma index
+  - radiotherapy quality assurance
+  - AAPM TG-218
+  - EGSnrc
+  - 3ddose
+  - medical physics
+preferred-citation:
+  type: article
+  title: "An open-source software for calculating 1D gamma index in radiation therapy"
+  authors:
+    - family-names: Duong
+      given-names: Thanh-Tai
+      orcid: "https://orcid.org/0000-0001-7276-8105"
+  journal: "Journal of King Saud University - Science"
+  year: 2023
+  volume: 35
+  issue: 10
+  start: "102937"
+  doi: "10.1016/j.jksus.2023.102937"
