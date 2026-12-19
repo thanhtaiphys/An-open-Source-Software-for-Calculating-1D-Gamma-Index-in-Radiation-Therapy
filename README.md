@@ -1,6 +1,7 @@
 # Open-Source Software for Calculating 1D Gamma Index in Radiation Therapy
 
 [![PyPI](https://img.shields.io/pypi/v/gamma1d-rt.svg)](https://pypi.org/project/gamma1d-rt/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy/blob/main/notebooks/quickstart_colab.ipynb)
 [![CI](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25294541-1682D4)](https://doi.org/10.5281/zenodo.25294541)
