@@ -1,7 +1,9 @@
 # Open-Source Software for Calculating 1D Gamma Index in Radiation Therapy
 
+[![PyPI](https://img.shields.io/pypi/v/gamma1d-rt.svg)](https://pypi.org/project/gamma1d-rt/)
 [![CI](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25294541-1682D4)](https://doi.org/10.5281/zenodo.25294541)
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.jksus.2023.102937-0f766e)](https://doi.org/10.1016/j.jksus.2023.102937)
 
 Open-source **MATLAB archival GUI** and **modern vectorized Python companion package (`gamma1d-rt`)** for 1D Gamma Index verification between measured beam profiles and Monte Carlo (`EGSnrc`/`DOSXYZnrc` `.3ddose`) or TPS calculations in external-beam radiation therapy.
@@ -24,6 +26,14 @@ See [`docs/SCIENTIFIC_AUDIT_AND_BENCHMARK.md`](docs/SCIENTIFIC_AUDIT_AND_BENCHMA
 ---
 
 ## Quick Start (Python 3.10+)
+
+Install directly from [PyPI](https://pypi.org/project/gamma1d-rt/):
+
+```bash
+pip install gamma1d-rt
+```
+
+Or install from source for development:
 
 ```bash
 pip install -e ".[dev]"
